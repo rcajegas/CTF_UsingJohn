@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DarkCom Secure Portal</title>
+    <style>
+        body {
+            background-color: #050505;
+            background: radial-gradient(circle, #0a0a0f 40%, #000000 100%);
+            color: #ff1a1a;
+            font-family: "Courier New", monospace;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: #ff3333;
+            text-shadow: 0 0 5px #ff0000, 0 0 10px #0055ff;
+        }
+
+        .login-box {
+            border: 2px solid #ff0000;
+            width: 320px;
+            margin: auto;
+            padding: 20px;
+            background: linear-gradient(145deg, #0b0b0b 40%, #001133 100%);
+            border-radius: 8px;
+            box-shadow: 0 0 15px #0000ff50, 0 0 25px #ff000050 inset;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+            background: #000814;
+            border: 1px solid #0055ff;
+            color: #ff4d4d;
+            border-radius: 4px;
+            box-shadow: 0 0 8px #0022ff70;
+        }
+
+        input::placeholder {
+            color: #aa0000;
+        }
+
+        button {
+            padding: 10px 25px;
+            background: #ff0000;
+            border: none;
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            box-shadow: 0 0 10px #ff0000;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #0055ff;
+            color: #fff;
+            box-shadow: 0 0 12px #0055ff;
+        }
+
+        #flag-box {
+            margin-top: 25px;
+            color: #00ff00;
+            font-size: 20px;
+            display: none;
+            text-shadow: 0 0 10px #00ff00;
+        }
+
+        .glitch {
+            animation: glitch 1s infinite;
+        }
+
+        @keyframes glitch {
+            0% { text-shadow: 2px 2px #ff0000, -2px -2px #0055ff; }
+            50% { text-shadow: -2px -2px #ff0000, 2px 2px #0055ff; }
+            100% { text-shadow: 2px 2px #ff0000, -2px -2px #0055ff; }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="glitch">DarkCom Secure Login</h1>
+
+    <div class="login-box">
+        <p>Enter Credentials to Continue</p>
+        <input type="text" id="username" placeholder="Username"><br>
+        <input type="password" id="password" placeholder="Password"><br>
+        <button onclick="checkLogin()">ACCESS</button>
+    </div>
+
+    <div id="flag-box"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
